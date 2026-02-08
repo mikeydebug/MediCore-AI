@@ -320,4 +320,4 @@ If this project helped you win your hackathon or inspired your next idea, give i
 
 ---
 
-**Built with ❤️ for the future of healthcare**
+**Built with ❤️ by Mayank Soni for the future of healthcare**
