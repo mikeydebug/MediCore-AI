@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg-color: #0f172a;
+  --card-bg: rgba(30, 41, 59, 0.7);
+  --primary: #0ea5e9;
+  --primary-glow: rgba(14, 165, 233, 0.5);
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  /* Centering */
+  overflow-x: hidden;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(14, 165, 233, 0.1) 0%, transparent 20%),
+    radial-gradient(circle at 90% 80%, rgba(16, 185, 129, 0.1) 0%, transparent 20%);
+}
+
+#root {
+  width: 100%;
+}
+
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), #0284c7);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px var(--primary-glow);
+  font-family: 'Outfit', sans-serif;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px var(--primary-glow);
+}
+
+.input-field {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+  font-family: 'Inter', sans-serif;
+}
+
+.input-field:focus {
+  border-color: var(--primary);
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(14, 165, 233, 0.3);
+  border-radius: 50%;
+  border-top-color: var(--primary);
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Markdown Styling */
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  color: #e2e8f0;
+  margin-top: 1.5em;
+  font-family: 'Outfit', sans-serif;
+}
+
+.markdown-content h1 {
+  font-size: 1.8rem;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.5rem;
+}
+
+.markdown-content h2 {
+  font-size: 1.5rem;
+}
+
+.markdown-content h3 {
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.markdown-content p {
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin-bottom: 1em;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 1.5em;
+  margin-bottom: 1em;
+}
+
+.markdown-content li {
+  margin-bottom: 0.5em;
+  color: #cbd5e1;
+}
+
+.markdown-content strong {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.markdown-content blockquote {
+  border-left: 4px solid var(--primary);
+  margin: 1em 0;
+  padding-left: 1em;
+  color: #94a3b8;
+  font-style: italic;
+  background: rgba(14, 165, 233, 0.1);
+  padding: 10px;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(14, 165, 233, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(14, 165, 233, 0.5);
+}
+
+/* Calendar Heatmap Styles */
+.react-calendar-heatmap {
+  width: 100%;
+}
+
+.react-calendar-heatmap text {
+  font-size: 10px;
+  fill: #94a3b8;
+  font-family: 'Inter', sans-serif;
+}
+
+.react-calendar-heatmap .color-empty {
+  fill: rgba(30, 41, 59, 0.3);
+  stroke: rgba(148, 163, 184, 0.2);
+  stroke-width: 1;
+}
+
+.react-calendar-heatmap .color-low {
+  fill: #f59e0b;
+  stroke: #fb923c;
+  stroke-width: 1;
+  filter: drop-shadow(0 0 3px rgba(245, 158, 11, 0.5));
+}
+
+.react-calendar-heatmap .color-normal {
+  fill: #10b981;
+  stroke: #34d399;
+  stroke-width: 1;
+  filter: drop-shadow(0 0 3px rgba(16, 185, 129, 0.5));
+}
+
+.react-calendar-heatmap .color-high {
+  fill: #ef4444;
+  stroke: #f87171;
+  stroke-width: 1;
+  filter: drop-shadow(0 0 3px rgba(239, 68, 68, 0.5));
+  animation: pulse-red 2s ease-in-out infinite;
+}
+
+.react-calendar-heatmap rect:hover {
+  stroke: #0ea5e9;
+  stroke-width: 2px;
+  filter: drop-shadow(0 0 8px rgba(14, 165, 233, 0.8));
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
+
+@keyframes pulse-red {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.7;
+  }
+}
